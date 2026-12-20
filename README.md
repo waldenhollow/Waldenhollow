@@ -12,8 +12,8 @@ PMP · Pragmatic Institute Product Management Level VI · Six Sigma Yellow Belt
 
 | Project | What it is |
 |---|---|
-| [Project Quest](https://github.com/waldenhollow/Project-quest) | A 32-bit top-down project world: walk the office, talk to department NPCs, and see live task status, blockers, dependencies, and milestones — multilingual (EN/ES/FR), with JSON import/export as a bridge to Jira/Teamwork/Confluence |
-| [Stage-Gate + BOM Tool](https://github.com/waldenhollow/stage-gate-bom-tool) | Interactive launch-readiness and bill-of-materials costing calculator drawn from how physical-product launches actually run |
+| **Project Quest** — [▶ Try it live](https://waldenhollow.github.io/Project-quest/) · [Code](https://github.com/waldenhollow/Project-quest) | A 32-bit top-down project world: walk the office, talk to department NPCs, and see live task status, blockers, dependencies, and milestones — multilingual (EN/ES/FR), with JSON import/export as a bridge to Jira/Teamwork/Confluence |
+| **Stage-Gate + BOM Tool** — [▶ Try it live](https://waldenhollow.github.io/stage-gate-bom-tool/) · [Code](https://github.com/waldenhollow/stage-gate-bom-tool) | Interactive launch-readiness and bill-of-materials costing calculator drawn from how physical-product launches actually run |
 | [STAGEplot](https://github.com/waldenhollow/STAGEplot.) | Interactive 3D stage-plot tool so bands can send FOH and monitor engineers a clear, visual plot instead of a messy PDF |
 | [Grove-Vale](https://github.com/waldenhollow/Grove-Vale) | Acoustic iOS AU/VST concept — product thinking for a music tool, from a working musician |
 | [almanac-of-us](https://github.com/waldenhollow/almanac-of-us) | A heartfelt milestone calendar of life events you didn't know were coming |
